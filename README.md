@@ -18,7 +18,7 @@ python main.py
 
 ## Project Layout & Output Structure
 
-When `python domain_extractor.py` runs, it writes structured datasets, saved HTML pages, and categorized asset folders into `extracted_site/` (or your chosen `output_dir`).
+When `python main.py` runs, it writes structured datasets, saved HTML pages, and categorized asset folders into `extracted_site/` (or your chosen `output_dir`).
 
 With `PRESERVE_STRUCTURE = False` (categorized folders + collision-safe hashes):
 
